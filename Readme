@@ -1,0 +1,3 @@
+Initial Data Simulation: 
+Write the sap_simulator.py script. This script should use Python datetime and random libraries to generate a CSV file with timestamp, cpu_usage, and memory_usage columns.
+Ensure the data looks like a typical day, with a single, clear spike to simulate an anomaly.
